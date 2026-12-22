@@ -4,7 +4,7 @@ Official website of **Visuark Digital Agency** (Jodhpur, Rajasthan) — web deve
 graphic design, video editing and UI/UX design.
 
 The site is `index.html` (markup, CSS and JavaScript) plus `assets-1.js` …
-`assets-6.js`, which hold the site's images as data URIs in chunks (split so each
+`assets-4.js`, which hold the site's images as data URIs in chunks (split so each
 file stays small enough to push to GitHub). `index.html` loads those chunk files
 with relative `<script src="assets-N.js">` tags, so **keep all of them in the same
 folder as `index.html`** — moving `index.html` on its own will break the images.
